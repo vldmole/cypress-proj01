@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "test": "cypress open"
+  },
+  "devDependencies": {
+    "cypress": "^15.8.1"
+  }
+}
